@@ -1,4 +1,4 @@
-import { View, Text, TextInput, Button, StyleSheet } from 'react-native';
+import { Button, StyleSheet, Text, TextInput, View } from 'react-native';
 
 export default function LoginScreen({ navigation }) {
   return (
@@ -9,7 +9,7 @@ export default function LoginScreen({ navigation }) {
       <TextInput placeholder="Contraseña" secureTextEntry style={styles.input} />
 
       <Button 
-        title="Entrar" 
+        title="Ingresar" 
         onPress={() => navigation.replace('Main')} 
       />
 
